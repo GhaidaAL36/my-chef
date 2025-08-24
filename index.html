@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="app.js"></script>
+    <title>My Chef</title>
+  </head>
+  <body>
+    <div class="game-container">
+      <div id="game-timer" class="timer">
+        <div class="ring" id="timer-ring"></div>
+        <div class="face">
+          <div class="ticks">
+            <span class="tick t0"></span>
+            <span class="tick t90"></span>
+            <span class="tick t180"></span>
+            <span class="tick t270"></span>
+          </div>
+          <div class="hand" id="timer-hand"></div>
+          <div class="time" id="timer-text">00:10</div>
+          <div class="label">COOK</div>
+        </div>
+      </div>
+      <div id="result-box" class="result-box"></div>
+      <div class="chef"></div>
+      <div class="fridge-popup">
+        <div class="fridge">
+          <img
+            src="assets/eggs.svg"
+            class="fridge-item"
+            data-item="egg"
+            alt="egg"
+          />
+          <img
+            src="assets/breadSlice.svg"
+            class="fridge-item"
+            data-item="breadSlice"
+            alt="bread Slice"
+          />
+          <img
+            src="assets/burgerSlice.svg"
+            class="fridge-item"
+            data-item="burgerSlice"
+            alt="burger Slice"
+          />
+          <img
+            src="assets/cheeseSlice.svg"
+            class="fridge-item"
+            data-item="cheeseSlice"
+            alt="cheese Slice"
+          />
+          <img
+            src="assets/chicken.svg"
+            class="fridge-item"
+            data-item="chicken"
+            alt="chicken"
+          />
+          <img
+            src="assets/hotDog.svg"
+            class="fridge-item"
+            data-item="hotDog"
+            alt="hot Dog"
+          />
+          <img
+            src="assets/ketchup.svg"
+            class="fridge-item"
+            data-item="ketchup"
+            alt="ketchup"
+          />
+          <img
+            src="assets/lettuce.svg"
+            class="fridge-item"
+            data-item="lettuce"
+            alt="lettuce"
+          />
+          <img
+            src="assets/potato.svg"
+            class="fridge-item"
+            data-item="potato"
+            alt="potato"
+          />
+          <img
+            src="assets/rice.svg"
+            class="fridge-item"
+            data-item="rice"
+            alt="rice"
+          />
+          <img
+            src="assets/toast.svg"
+            class="fridge-item"
+            data-item="toast"
+            alt="toast"
+          />
+        </div>
+        <div class="close-btn">Close fridge</div>
+      </div>
+
+      <div class="error-popup" id="errorPopup">
+        <div class="error-box">
+          <h1>This game only available on laptop</h1>
+          <h3>Please try it using a laptop.</h3>
+          <h5>Mobile version coming soon - or maybe never.</h5>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
