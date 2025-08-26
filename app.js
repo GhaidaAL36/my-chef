@@ -76,8 +76,11 @@ window.onload = function () {
     EggToast: ["egg", "toast"],
     FriedEggs: ["egg"],
     HotDogMeal: ["hotDog", "toast"],
-    kabsa: ["rice", "chicken"],
+    kabsa: ["rice", "chicken" , "onion" , "tomato"],
     Fries: ["potato"],
+    sandwich: ["toast", "cheeseSlice", "lettuce" , "tomato"],
+    nodels: ["egg" , "nodelsRaw" , "green-onion" ],
+    salad: ["cucamber" , "lettuce" , "tomato" , "onion" , "oilve"],
   };
 
   document.addEventListener("keydown", (e) => {
@@ -138,7 +141,7 @@ window.onload = function () {
     });
   });
 
-  function startCookingTimer(seconds = 15) {
+  function startCookingTimer(seconds = 30) {
     if (!ovenItems.length) return;
 
     clearInterval(cookingTimer);
@@ -230,8 +233,8 @@ window.onload = function () {
   const popup = document.getElementById("errorPopup");
 
   if (!isLaptopOrDesktop()) {
-    popup.classList.add("show"); 
+    popup.classList.add("show");
   } else {
-    popup.classList.remove("show"); 
+    popup.classList.remove("show");
   }
 };
